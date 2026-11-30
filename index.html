@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffe3ed">
+
+    <title>Un pequeño mundo para my love ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="logo">♡ Para Chiqui ♡</div>
+
+        <button id="music-button">🎵 Reproducir música</button>
+
+        <audio id="background-music" loop preload="auto">
+            <source src="assets/music/cancion.mp3" type="audio/mpeg">
+        </audio>
+    </header>
+
+    <main>
+
+        <!-- PANTALLA 1: BIENVENIDA -->
+        <section id="welcome" class="screen active">
+
+            <div class="characters">
+                <img src="assets/images/chiikawa.png" alt="Chiikawa">
+                <img src="assets/images/hachiware.png" alt="Hachiware">
+                <img src="assets/images/usagi.png" alt="Usagi">
+            </div>
+
+            <h1>Hola cariño ♡</h1>
+
+            <p class="subtitle">Mira arriba💜, JAJAJA, mira este regalo amor</p>
+
+            <p>
+                Hice esta pagina bien aura y pro para ti.
+                Quieres verla???
+            </p>
+
+            
+
+
+            <button class="main-button" data-next="envelope">
+                Abrir mi regalo ♡
+            </button>
+
+        </section>
+
+
+        <!-- PANTALLA 2: SOBRE -->
+        <section id="envelope" class="screen">
+
+            <p class="subtitle">Tengo algo que quiero decirte...</p>
+
+            <h1>Una sorprecita para vos</h1>
+
+            <div id="envelope-animation" class="envelope">
+                💌
+            </div>
+
+            <p>Hay una cartita esperándote.</p>
+
+            <button id="open-letter" class="main-button">
+                Abrir sobre ♡
+            </button>
+
+            <div id="letter-preview" class="hidden">
+                <p>He preparado estas palabras especialmente para ti Chiqui.</p>
+                <button class="main-button" data-next="letter">
+                    Leer mi carta
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- PANTALLA 3: CARTA PERSONAL -->
+        <section id="letter" class="screen">
+
+            <h1>Para mi cielo ♡</h1>
+
+            <article class="letter-paper">
+                <p class="letter-content">
+                    Hola amor, Como estas??
+                    Te queria dedicar un 67 y unas palabras para ti.
+                    Oye, tu no sabes lo feliz que estoy ahora, que te tengo a ti,
+                    a-ti AKSKASJASKJ. Pero bueno, cada vez estoy mas y 
+                    mas enamorado de ti, para mi tu seras siempre super buena, inteligente
+                    fuerte, amable, amorosa, calida. kiut, buena amiga y
+                    buena novia. Se buguea un poco el texto pero x.
+                    Te amo mucho
+                </p>
+
+                <p class="signature">
+                    Con cariño, para vos. ♡
+                </p>
+            </article>
+
+            <button class="main-button" data-next="game">
+                Y mira un jueguito para pros ♡
+            </button>
+
+        </section>
+
+
+        <!-- PANTALLA 4: MINIJUEGO -->
+        <section id="game" class="screen">
+
+            <h1>¡Atrapa los corazones!</h1>
+
+            <p>
+                Recogé 15 corazones antes de que termine el tiempo.
+            </p>
+
+            <div class="game-info">
+                <span>Puntos: <strong id="score">0</strong></span>
+                <span>Tiempo: <strong id="timer">30</strong>s</span>
+            </div>
+
+            <div id="game-area" class="game-area">
+                <p class="game-instructions">
+                    ¡Preparada para jugar! ♡
+                </p>
+            </div>
+
+            <button id="start-game" class="main-button">
+                ¡Comenzar!
+            </button>
+
+            <div id="game-result" class="hidden">
+                <h2 id="result-title">¡Lo lograste!</h2>
+                <p id="result-message"></p>
+
+                <button id="reward-button" class="main-button hidden">
+                    Abrir mi sorpresa ♡
+                </button>
+
+                <button id="retry-game" class="secondary-button">
+                    Volver a jugar
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- PANTALLA 5: CONTADOR -->
+        <section id="counter" class="screen">
+
+            <h1>Tiempo que llevamos siendo novios ♡</h1>
+
+            <p>Desde aquel 21 de noviembre de 2026...</p>
+
+            <div class="counter-container">
+
+                <div class="counter-box">
+                    <strong id="days">0</strong>
+                    <span>Días</span>
+                </div>
+
+                <div class="counter-box">
+                    <strong id="hours">0</strong>
+                    <span>Horas</span>
+                </div>
+
+                <div class="counter-box">
+                    <strong id="minutes">0</strong>
+                    <span>Minutos</span>
+                </div>
+
+                <div class="counter-box">
+                    <strong id="seconds">0</strong>
+                    <span>Segundos</span>
+                </div>
+
+            </div>
+
+            <div class="characters">
+                <img src="assets/images/chiikawa.png" alt="Chiikawa">
+                <img src="assets/images/hachiware.png" alt="Hachiware">
+                <img src="assets/images/usagi.png" alt="Usagi">
+            </div>
+
+            <h2>Nos queda mucho amor, espero ser feliz contigo siempre.</h2>
+
+            <p>Gracias por formar parte de mi mundo Ikhlas. ♡</p>
+
+        </section>
+
+
+        <!-- PANTALLA EXTRA: SEGUNDA CARTA -->
+        <section id="reward" class="screen">
+
+            <h1>Una última sorpresita ♡</h1>
+
+            <div id="reward-envelope" class="envelope">
+                💝
+            </div>
+
+            <button id="open-reward" class="main-button">
+                Abrir cartita
+            </button>
+
+            <article id="reward-letter" class="letter-paper hidden">
+                <p>Por si no es suficiente hice un juego, bueno la IA tampoco se tanto JAJKAKJA.
+                    Aca te queria expresar lo feliz que estoy contigo, por que chiqui, 
+                    aun siendo amigos tu iluminabas muchos de mis dias malos, 
+                    me hacias caer en cuenta de varias cosas, me has hecho cambiar para bien,
+                    y eso hace una buena mujer, no se que hice para merecerte, eres tan bonita.
+
+                    TE AMOOO MUCHOOOOOOOOOOOO
+                </p>
+            </article>
+
+            <button class="main-button" data-next="counter">
+                Continuar ♡
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        Hecho con cariño, especialmente para Chiqui ♡
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
